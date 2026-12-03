@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Numanpaf885
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning about coding in python
-- 💞️ I’m looking to collaborate on my friend abdul
 - 📫 How to reach me: numannaeempaf@gmail.com
 
 <!---
